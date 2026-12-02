@@ -1,4 +1,3 @@
-
 import pandas as pd
 import gradio as gr
 import joblib
@@ -34,4 +33,4 @@ app = gr.Interface(
     title="Disease Prediction System"
 )
 
-app.launch(share=False, inline=True)
+app.launch(share=True, inline=True)
